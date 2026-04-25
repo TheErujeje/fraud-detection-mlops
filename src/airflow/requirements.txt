@@ -1,0 +1,9 @@
+xgboost[cpu]
+kafka-python
+pyyaml
+imbalanced-learn
+pandas
+scikit-learn
+boto3
+mlflow
+matplotlib
